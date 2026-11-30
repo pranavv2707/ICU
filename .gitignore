@@ -6,3 +6,4 @@ __pycache__/
 *.csv.gz
 /notebooks/*.parquet
 /notebooks/*.npy
+*.joblib
